@@ -12,7 +12,7 @@ int main() {
     }
 
     printf("Enter element to search: ");
-    scanf("%d", &key);
+    scanf("%d", &key); //key
 
     for(int i = 0; i < n; i++) {
         if(arr[i] == key) {
