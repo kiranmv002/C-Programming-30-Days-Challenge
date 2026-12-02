@@ -11,7 +11,7 @@ int main() {
     struct Node *head = malloc(sizeof(struct Node));
     struct Node *newNode = malloc(sizeof(struct Node));
 
-    head->data = 20;
+    head->data = 30;
     head->next = head;
 
     printf("Enter value: ");
