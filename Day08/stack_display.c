@@ -1,7 +1,7 @@
 #define SIZE 5
 
 int stack[SIZE] = {10,20,30,40};
-int top = 2;
+int top = 3;
 
 void display() {
 
